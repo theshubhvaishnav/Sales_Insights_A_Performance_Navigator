@@ -4,9 +4,7 @@
 
 Our Sales Insights project uses Power BI to turn raw sales data into helpful insights. With Excel, DAX, and SQL, we've built a user-friendly dashboard for stakeholders to understand sales performance easily.
 
-[Live Report Link](https://app.powerbi.com/view?r=eyJrIjoiOTZiMDAzMGYtMjMxMS00YTY5LWFhNTQtZDg1ZDIwZTEyN2VlIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=ReportSection7f3c07ed7fab4f76ab26
-
-) 
+[Live Report Link](https://app.powerbi.com/view?r=eyJrIjoiOTZiMDAzMGYtMjMxMS00YTY5LWFhNTQtZDg1ZDIwZTEyN2VlIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=ReportSection7f3c07ed7fab4f76ab26)
 
 ## Tech stacks
 
